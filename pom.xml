@@ -25,7 +25,7 @@
 		<jsp-api.version>3.1.0</jsp-api.version>
 		<jstl-api>3.0.0</jstl-api>
 		<junit.version>4.13.2</junit.version>
-		<log4j.version>2.14.0</log4j.version>
+		<log4j.version>2.23.1</log4j.version>
 		<mojarra.version>4.0.2</mojarra.version>
 		<myfaces.version>4.0.0</myfaces.version>
 		<primefaces.version>11.0.0</primefaces.version>
@@ -33,6 +33,7 @@
 		<webflow.version>3.0.1-SNAPSHOT</webflow.version>
 		<weld.version>5.0.0.Final</weld.version>
 		<maven-surefire-plugin.version>2.22.2</maven-surefire-plugin.version>
+		<spring-boot.version>3.3.2</spring-boot.version>
 	</properties>
 
 	<dependencyManagement>
@@ -50,6 +51,13 @@
 				<type>pom</type>
 				<scope>import</scope>
 				<version>6.4.0</version>
+			</dependency>
+			<dependency>
+				<groupId>org.springframework.boot</groupId>
+				<artifactId>spring-boot-dependencies</artifactId>
+				<version>${spring-boot.version}</version>
+				<type>pom</type>
+				<scope>import</scope>
 			</dependency>
 			<dependency>
 				<groupId>org.slf4j</groupId>
